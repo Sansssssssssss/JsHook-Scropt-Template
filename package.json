@@ -12,7 +12,7 @@
   "devDependencies": {
     "@types/frida-gum": "^17.2.0",
     "@types/node": "^16.11.12",
-    "frida-compile": "^10.2.5",
+    "frida-compile": "^19.1.0",
     "frida-il2cpp-bridge": ""
   },
   "dependencies": {}
